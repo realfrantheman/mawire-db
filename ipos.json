@@ -10996,6 +10996,61 @@
     "dependencyIngestion": null
   },
   {
+    "id": "ipo-63004f8da0791d0a",
+    "slug": "aupenheim-holdings-inc",
+    "name": "Aupenheim Holdings Inc.",
+    "legalName": "Aupenheim Holdings Inc.",
+    "sector": "Other",
+    "industry": "Services-Management Consulting Services",
+    "description": null,
+    "headquarters": "8 THE GREEN, SUITE B, DOVER, DE, 19901",
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": "Nasdaq",
+    "ticker": "in",
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-17",
+    "latestUpdateDate": "2026-12-17",
+    "filingType": "S-1",
+    "cik": "2159516",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/aupens1a1121626.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Aupenheim Holdings Inc. S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/aupens1a1121626.htm",
+        "publisher": "SEC",
+        "date": "2026-12-17",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Aupenheim Holdings Inc. S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526005028/aupens1101426.htm",
+        "publisher": "SEC",
+        "date": "2026-10-27",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Aupenheim Holdings Inc. filed S-1 with the SEC on 2026-12-17.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
     "id": "ipo-1263c81981d24def",
     "slug": "consumerdirect-inc",
     "name": "ConsumerDirect, Inc",
@@ -11098,6 +11153,53 @@
       }
     ],
     "notes": "Laris Growth Acquisition Corp. (LARS) filed S-1 with the SEC on 2026-12-17.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-5998222a952824eb",
+    "slug": "mineralrite-corp-rite",
+    "name": "MINERALRITE Corp (RITE)",
+    "legalName": "MINERALRITE Corp (RITE)",
+    "sector": "Other",
+    "industry": "Miscellaneous Metal Ores",
+    "description": null,
+    "headquarters": "325 N. ST. PAUL STREET, SUITE 3100, DALLAS, TX, 75201",
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": "OTC",
+    "ticker": "RITE",
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-17",
+    "latestUpdateDate": "2026-12-17",
+    "filingType": "S-1",
+    "cik": "1096296",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003359/n4863_x33-s1.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "MINERALRITE Corp (RITE) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003359/n4863_x33-s1.htm",
+        "publisher": "SEC",
+        "date": "2026-12-17",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "MINERALRITE Corp (RITE) filed S-1 with the SEC on 2026-12-17.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -11357,7 +11459,7 @@
         "confidence": 1
       },
       {
-        "title": "AEI CapForce II Investment Corp S-1",
+        "title": "AEI CapForce II Investment Corp S-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226035799/forms-1a.htm",
         "publisher": "SEC",
         "date": "2026-08-03",
@@ -18227,53 +18329,6 @@
     "dependencyIngestion": null
   },
   {
-    "id": "ipo-63004f8da0791d0a",
-    "slug": "aupenheim-holdings-inc",
-    "name": "Aupenheim Holdings Inc.",
-    "legalName": "Aupenheim Holdings Inc.",
-    "sector": "Other",
-    "industry": null,
-    "description": null,
-    "headquarters": "8 THE GREEN, SUITE B, DOVER, DE, 19901",
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": "Nasdaq",
-    "ticker": "in",
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-10-27",
-    "latestUpdateDate": "2026-10-27",
-    "filingType": "S-1",
-    "cik": "2159516",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526005028/aupens1101426.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Aupenheim Holdings Inc. S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526005028/aupens1101426.htm",
-        "publisher": "SEC",
-        "date": "2026-10-27",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Aupenheim Holdings Inc. filed S-1 with the SEC on 2026-10-27.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
     "id": "ipo-0e552687a1fd2af4",
     "slug": "heroic-empire-acquisition-ltd",
     "name": "Heroic Empire Acquisition Ltd",
@@ -18641,9 +18696,9 @@
     "name": "Ealixir, Inc. (EAXR)",
     "legalName": "Ealixir, Inc. (EAXR)",
     "sector": "Technology",
-    "industry": "Services-Prepackaged Software",
+    "industry": null,
     "description": null,
-    "headquarters": "40 SW 13TH ST.,, PENTHOUSE 1, MIAMI, FL, 33130",
+    "headquarters": null,
     "valuation": null,
     "valuationNum": null,
     "priceRange": null,
@@ -18654,8 +18709,8 @@
     "leadUnderwriters": [],
     "status": "filed",
     "statusLabel": "Filed",
-    "exchange": "OTC",
-    "ticker": "EAXR",
+    "exchange": null,
+    "ticker": null,
     "expected": null,
     "ipoDate": null,
     "filingDate": "2026-10-21",
@@ -107893,14 +107948,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/2085932/000121390026057807/ea0256940-10.htm",
         "publisher": "SEC",
         "date": "2026-05-15",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Energy Transition Special Opportunities (ETSS) S-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/2085932/000121390026056174/ea0256940-09.htm",
-        "publisher": "SEC",
-        "date": "2026-05-14",
         "type": "filing",
         "confidence": 1
       }
