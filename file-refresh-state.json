@@ -5041,7 +5041,31 @@
       "error": null,
       "lastAttemptAt": "2026-12-16T21:42:03.525Z",
       "ruleVersion": "strict-control-v3"
+    },
+    "0001213900-26-130163": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-17T02:21:13.623Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0000100493-26-000092": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-17T02:21:14.115Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001193125-26-499567": {
+      "attempts": 1,
+      "status": "needs_review",
+      "reasonCode": "primary_source_truncated_before_verification",
+      "error": null,
+      "lastAttemptAt": "2026-12-17T02:21:16.473Z",
+      "ruleVersion": "strict-control-v3"
     }
   },
-  "updatedAt": "2026-12-16T21:42:14.523Z"
+  "updatedAt": "2026-12-17T02:21:16.723Z"
 }
