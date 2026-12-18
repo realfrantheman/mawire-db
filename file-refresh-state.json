@@ -50,46 +50,6 @@
       "lastAttemptAt": "2026-11-04T09:08:11.623Z",
       "ruleVersion": "strict-control-v3"
     },
-    "0001493152-26-049716": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-03T15:04:17.885Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001493152-26-049657": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "party_not_confirmed_in_primary_source",
-      "error": null,
-      "lastAttemptAt": "2026-11-03T15:04:18.313Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001437749-26-034477": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-03T15:04:18.788Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001140361-26-041702": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-03T15:04:19.206Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001140361-26-041643": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "party_not_confirmed_in_primary_source",
-      "error": null,
-      "lastAttemptAt": "2026-11-03T15:04:19.928Z",
-      "ruleVersion": "strict-control-v3"
-    },
     "0001213900-26-115045": {
       "attempts": 5,
       "status": "needs_review",
@@ -5201,7 +5161,31 @@
       "error": null,
       "lastAttemptAt": "2026-12-18T13:49:57.461Z",
       "ruleVersion": "strict-control-v3"
+    },
+    "0002071876-26-000276": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-18T18:52:00.563Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001628280-26-080282": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-18T18:52:01.178Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001104659-26-139035": {
+      "attempts": 1,
+      "status": "needs_review",
+      "reasonCode": "sec_party_roles_not_proven",
+      "error": null,
+      "lastAttemptAt": "2026-12-18T18:52:01.722Z",
+      "ruleVersion": "strict-control-v3"
     }
   },
-  "updatedAt": "2026-12-18T13:50:07.411Z"
+  "updatedAt": "2026-12-18T18:52:01.972Z"
 }
