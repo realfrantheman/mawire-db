@@ -2,22 +2,6 @@
   "version": 1,
   "ruleVersion": "strict-control-v3",
   "filings": {
-    "0001213900-26-115045": {
-      "attempts": 5,
-      "status": "needs_review",
-      "reasonCode": "primary_source_truncated_before_verification",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:46.968Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-444432": {
-      "attempts": 5,
-      "status": "needs_review",
-      "reasonCode": "sec_party_roles_not_proven",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:48.263Z",
-      "ruleVersion": "strict-control-v3"
-    },
     "0001140361-26-041824": {
       "attempts": 5,
       "status": "needs_review",
@@ -64,86 +48,6 @@
       "reasonCode": "primary_source_truncated_before_verification",
       "error": null,
       "lastAttemptAt": "2026-11-06T10:48:57.787Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001213900-26-116028": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:36.670Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001213900-26-116001": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:37.123Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001213900-26-115999": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:37.475Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001213900-26-115935": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:37.817Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001213900-26-115856": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:38.263Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-447289": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:39.055Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-447109": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:39.537Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-447005": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:40.268Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001104659-26-122756": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "party_not_confirmed_in_primary_source",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:41.164Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001074828-26-000099": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-04T23:38:41.796Z",
       "ruleVersion": "strict-control-v3"
     },
     "0000916789-26-000145": {
@@ -5067,5 +4971,5 @@
       "ruleVersion": "strict-control-v3"
     }
   },
-  "updatedAt": "2026-12-19T22:05:12.572Z"
+  "updatedAt": "2026-12-20T00:55:06.525Z"
 }
