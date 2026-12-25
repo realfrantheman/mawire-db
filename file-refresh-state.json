@@ -122,14 +122,6 @@
       "lastAttemptAt": "2026-11-12T11:00:31.034Z",
       "ruleVersion": "strict-control-v3"
     },
-    "0001493152-26-050996": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-10T23:16:23.938Z",
-      "ruleVersion": "strict-control-v3"
-    },
     "0001213900-26-118114": {
       "attempts": 5,
       "status": "needs_review",
@@ -138,44 +130,12 @@
       "lastAttemptAt": "2026-11-12T11:00:31.404Z",
       "ruleVersion": "strict-control-v3"
     },
-    "0001213900-26-118108": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-10T23:16:25.337Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001213900-26-118004": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-10T23:16:25.829Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-455119": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-11-10T23:16:26.713Z",
-      "ruleVersion": "strict-control-v3"
-    },
     "0001104659-26-125224": {
       "attempts": 5,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
       "lastAttemptAt": "2026-11-12T11:00:32.596Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-455784": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "non_mna_context",
-      "error": null,
-      "lastAttemptAt": "2026-11-10T23:16:28.067Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001213900-26-118113": {
@@ -5019,5 +4979,5 @@
       "ruleVersion": "strict-control-v3"
     }
   },
-  "updatedAt": "2026-12-25T19:48:37.862Z"
+  "updatedAt": "2026-12-25T23:57:49.356Z"
 }
